@@ -1,0 +1,22 @@
+[
+  {
+    "question": "How accurate is FaceGuard's facial recognition?",
+    "answer": "FaceGuard uses MediaPipe face detection paired with deep facial embeddings to deliver sub-second recognition with high accuracy across varying lighting conditions and camera angles."
+  },
+  {
+    "question": "How is biometric data stored and protected?",
+    "answer": "FaceGuard stores mathematical facial embeddings rather than raw video streams in your MongoDB database, ensuring student and staff privacy while enabling instant verification."
+  },
+  {
+    "question": "Can administrators manually override attendance records?",
+    "answer": "Yes. Authorized staff can review live logs, handle edge cases, and apply manual attendance overrides directly from the FaceGuard dashboard."
+  },
+  {
+    "question": "What cameras are supported by FaceGuard?",
+    "answer": "FaceGuard works with standard USB webcams, IP/RTSP security cameras, and browser-based video feeds via our proxy stream API."
+  },
+  {
+    "question": "How do I enroll new students or staff?",
+    "answer": "Navigate to the Enroll page in the dashboard, capture a few quick face samples, and FaceGuard automatically syncs the embeddings for real-time recognition."
+  }
+]

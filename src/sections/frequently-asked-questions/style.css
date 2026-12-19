@@ -1,0 +1,31 @@
+.frequently-asked-questions-root { isolation: isolate; }
+
+:where(.frequently-asked-questions-root) :where(ol, ul) { list-style: revert; margin: revert; padding: revert; }
+
+:where(.frequently-asked-questions-root) :where(h1, h2, h3, h4, h5, h6, p) { margin: revert; font-size: revert; font-weight: revert; }
+
+@font-face{font-family:articulat;src:url('https://assets.21st.dev/42nd/studio/5c205c20438667901b019ae2e33b73238a2fa9beaa2be1377ee12aedc6883645/assets/articulat-regular.woff2') format('woff2');font-weight:400;font-display:swap}
+
+@font-face{font-family:articulat;src:url('https://assets.21st.dev/42nd/studio/5c205c20438667901b019ae2e33b73238a2fa9beaa2be1377ee12aedc6883645/assets/articulat-semibold.woff2') format('woff2');font-weight:600;font-display:swap}
+
+@scope (.frequently-asked-questions-root) {
+
+
+*{box-sizing:border-box}
+:scope{margin:0;background:#06000e;color:#fff;font-family:articulat,Arial,sans-serif;font-size:16px;line-height:24px;letter-spacing:.1px}
+.faq-section{position:relative;z-index:10;overflow:hidden;padding:128px 0}
+.faq-card{position:relative;z-index:10;max-width:768px;margin:0 auto;padding:64px 48px;background:#06000e;border:1px solid rgb(255 255 255 / .1);border-radius:28px}
+h2{margin:0 0 48px;text-align:center;font-size:40px;font-weight:600;line-height:48px;letter-spacing:-1px;text-wrap:balance}
+.faq-list{border-top:1px solid rgb(255 255 255 / .0643137);border-bottom:1px solid rgb(255 255 255 / .0643137)}
+details+details{border-top:1px solid rgb(255 255 255 / .0643137)}
+summary{display:flex;align-items:center;justify-content:space-between;gap:24px;cursor:pointer;list-style:none;padding:24px 0;font-size:18px;font-weight:600;line-height:28px}
+summary::-webkit-details-marker{display:none}
+summary svg{width:16px;height:16px;flex-shrink:0;color:rgb(255 255 255 / .5);transition:rotate .2s cubic-bezier(.4,0,.2,1)}
+details[open] summary svg{rotate:45deg}
+details p{margin:0;padding:0 0 28px;line-height:26px;color:rgb(255 255 255 / .75);text-wrap:pretty}
+.grain{position:fixed;inset:0;z-index:50;pointer-events:none;opacity:.04;background-image:url('https://assets.21st.dev/42nd/studio/5c205c20438667901b019ae2e33b73238a2fa9beaa2be1377ee12aedc6883645/assets/noise.svg');background-size:200px 200px;transform:translateZ(0)}
+@media(max-width:767px){.faq-section{padding:96px 0}.faq-card{padding:48px 24px;margin:0 16px}h2{font-size:32px;line-height:40px;letter-spacing:-1px}}
+@media(min-width:640px) and (max-width:767px){.faq-card{margin:0 auto}}
+@media(prefers-reduced-motion:reduce){summary svg{transition:none}}
+
+}

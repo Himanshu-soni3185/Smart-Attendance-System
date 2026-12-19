@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none">
+  <rect width="32" height="32" rx="8" fill="#0b1220"/>
+  <!-- Corner scan brackets -->
+  <path d="M7 11V8.5A1.5 1.5 0 0 1 8.5 7H11" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M21 7h2.5A1.5 1.5 0 0 1 25 8.5V11" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25 21v2.5A1.5 1.5 0 0 1 23.5 25H21" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <path d="M11 25H8.5A1.5 1.5 0 0 1 7 23.5V21" stroke="#38BDF8" stroke-width="2" stroke-linecap="round"/>
+  <!-- Face outline / features -->
+  <circle cx="13" cy="14" r="1.25" fill="#E0F2FE"/>
+  <circle cx="19" cy="14" r="1.25" fill="#E0F2FE"/>
+  <path d="M13 19.5c1.5 1.5 4.5 1.5 6 0" stroke="#E0F2FE" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- Animated scan line -->
+  <line x1="8" y1="11" x2="24" y2="11" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" opacity="0.85">
+    <animate attributeName="y1" values="10;22;10" dur="2.4s" repeatCount="indefinite"/>
+    <animate attributeName="y2" values="10;22;10" dur="2.4s" repeatCount="indefinite"/>
+  </line>
+</svg>

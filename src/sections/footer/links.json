@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Platform",
+    "links": [
+      {
+        "label": "Live Recognition",
+        "url": "/dashboard",
+        "external": false,
+        "icon": null
+      },
+      {
+        "label": "Student Enrollment",
+        "url": "/dashboard",
+        "external": false,
+        "icon": null
+      },
+      {
+        "label": "Attendance Logs",
+        "url": "/dashboard",
+        "external": false,
+        "icon": null
+      }
+    ]
+  },
+  {
+    "title": "Access",
+    "links": [
+      {
+        "label": "Admin Login",
+        "url": "/login",
+        "external": false,
+        "icon": null
+      },
+      {
+        "label": "Dashboard",
+        "url": "/dashboard",
+        "external": false,
+        "icon": null
+      }
+    ]
+  }
+]
